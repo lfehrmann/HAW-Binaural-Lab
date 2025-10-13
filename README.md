@@ -27,13 +27,13 @@ To build the plugin from source:
 A precompiled macOS .vst3 build is available under the Releases section.
 
 #### Installation:
-	1.	Download and unzip the release archive.
-	2.	Move the .vst3 file to your local plugin directory:
+1.	Download and unzip the release archive.
+2.	Move the .vst3 file to your local plugin directory:
 
-~/Library/Audio/Plug-Ins/VST3/
+	~/Library/Audio/Plug-Ins/VST3/
 
 
-	3.	Open your DAW — the plugin will appear as HAW Binaural Lab.
+3.	Open your DAW — the plugin will appear as HAW Binaural Lab.
 
 ## Customization:
 - Right-click the plugin in Finder → Show Package Contents.
