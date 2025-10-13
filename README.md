@@ -3,7 +3,7 @@ HAW Binaural Lab – Binaural Convolution Plugin
 HAW Binaural Lab is a modular, extensible binaural convolution plugin designed to simulate multichannel loudspeaker setups over headphones.
 It uses measured impulse responses and applies HRTF-based binauralization for realistic spatial rendering.
 
-⸻
+
 
 Features
 - Modular architecture with JSON-based configuration
@@ -11,7 +11,7 @@ Features
 - Easily extendable folder structure – simply drop new files into the plugin package
 - Built with JUCE and the BRT Library for binaural processing
 
-⸻
+
 
 Requirements
 
@@ -20,7 +20,7 @@ To build the plugin from source:
 - BRT Library (available at https://github.com/GrupoDiana/BRTLibrary)
 - Integrate BRT via your project’s Header Search Paths or CMake include directories.
 
-⸻
+
 
 macOS Release
 
@@ -44,12 +44,3 @@ Customization:
 - irs/ (impulse responses)
 - hptf/ (headphone transfer functions)
 - These files are automatically recognized the next time you load the plugin.
-
-⸻
-
-License
-
-This repository contains only the plugin source code and public resources.
-The Steinberg VST3 SDK and BRT Library are not included and must be obtained separately.
-
-⸻
